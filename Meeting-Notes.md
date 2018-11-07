@@ -1,4 +1,23 @@
-## Meetings Notes - 10/31/18
+## Meeting Notes - 11/6/18
+* Renzee
+  * Scale down initial data. Less volume and only 3 months (Oct, Nov, Dec)
+  * Combine us-east and us-west to us
+  * Add more deviation between baseline
+  * Add insight - Europe and Asia ad campaign. Europe sees an increase in events but Asia not so much in February
+  * Frontload insights into last month for showcase in midterm presentation (ad campaign, style trend, issue with manufacturer slowing down packaging)
+* Gaurav
+  * Take initial data to stage 2
+* Focus on stage 1 for midterm presentation
+* Establish stage insights 
+  * In general
+    * Total Count by X
+  * At various time intervals
+    * Year/Several Months - 
+    * Single Month - 
+    * Week - 
+    * Day
+
+## Meeting Notes - 10/31/18
 * Context
   * New storefront with recently established e-commerce site
   * Start from online order and take it to shipment
