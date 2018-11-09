@@ -1,3 +1,8 @@
+## Meeting Notes - 11/8/18
+* Modify BFNs to indicate insights; add direction to numbers
+* Complete Midterm Presentation by next meeting
+* Flesh out webpage mockup
+
 ## Meeting Notes - 11/6/18
 * Renzee
   * Scale down initial data. Less volume and only 3 months (Oct, Nov, Dec)
